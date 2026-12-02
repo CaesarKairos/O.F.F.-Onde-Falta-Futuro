@@ -12,7 +12,7 @@ SCENE_01_BASELINE_REF = "c2c01c2"
 RESOURCE_BASELINE_REF = "8fe1766"
 DIALOGUE_PATHS = sorted(Path("data/dialogues").rglob("*.json"))
 TEXT_FIELDS = {"text", "eng", "es", "esp", "message", "message_en", "message_es"}
-PORTRAIT_EXPRESSIONS = {"normal", "feliz", "triste", "brava", "confusa"}
+PORTRAIT_EXPRESSIONS = {"normal", "feliz", "triste", "brava", "confusa", "confuso"}
 RESOURCE_MESSAGE_FIELDS = (
     "message",
     "message_en",

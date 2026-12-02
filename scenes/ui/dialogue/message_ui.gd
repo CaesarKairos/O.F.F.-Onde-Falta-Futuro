@@ -64,7 +64,8 @@ const DEFAULT_PORTRAIT_EXPRESSION := "normal"
 
 var portraits = {
 	"bruno": {
-		"normal": preload("res://assets/art/characters/portraits/bruno icon.png")
+		"normal": preload("res://assets/art/characters/portraits/bruno/normal.png"),
+		"confuso": preload("res://assets/art/characters/portraits/bruno/confuso.png")
 	},
 	"lyanna": {
 		"normal": preload("res://assets/art/characters/portraits/lyanna/normal.png"),
@@ -74,7 +75,18 @@ var portraits = {
 		"confusa": preload("res://assets/art/characters/portraits/lyanna/confusa.png")
 	},
 	"cecilia": {
-		"normal": preload("res://assets/art/characters/portraits/ana paula renault icon.png")
+		"normal": preload("res://assets/art/characters/portraits/cecilia/normal.png"),
+		"feliz": preload("res://assets/art/characters/portraits/cecilia/feliz.png"),
+		"confusa": preload("res://assets/art/characters/portraits/cecilia/confusa.png")
+	},
+	"jose": {
+		"normal": preload("res://assets/art/characters/portraits/unknown/normal.png")
+	},
+	"paulo": {
+		"normal": preload("res://assets/art/characters/portraits/unknown/normal.png")
+	},
+	"joana": {
+		"normal": preload("res://assets/art/characters/portraits/unknown/normal.png")
 	}
 }
 

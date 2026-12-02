@@ -5,6 +5,7 @@
 	"nodes": {
 		"kitchen_001": {
 			"speaker": "Cecilia",
+			"image": "normal",
 			"text": "Esse café me salvou agora. Tá um frio horrível lá fora.",
 			"eng": "This coffee saved me now. It's terrible cold outside.",
 			"es": "Este café me salvó ahora mismo. Hace un frío horrible afuera.",
@@ -28,6 +29,7 @@
 		},
 		"phone_call_001": {
 			"speaker": "Paulo",
+			"image": "normal",
 			"text": "[pop]Alô, Lyanna? Lyanna?[/pop] Onde você está?",
 			"eng": "[pop]Hello, Lyanna? Lyanna?[/pop] Where are you?",
 			"es": "[pop]¿Hola, Lyanna? ¿Lyanna?[/pop] ¿Dónde estás?",
@@ -43,6 +45,7 @@
 		},
 		"phone_call_003": {
 			"speaker": "Paulo",
+			"image": "normal",
 			"text": "[fast]Esquece isso! O córrego transbordou, tá tudo parado e a prefeitura já tá tentando abafar a situação com...[/fast][pause=300] Ah, quer saber? Que se dane, não importa! [impact]*Só chega lá rápido!*[/impact]",
 			"eng": "[fast]Forget it! The creek overflowed, everything's stuck and the city hall is already trying to hush up the situation with...[/fast][pause=300] Ah, you know what? Screw it, never mind! [impact]*Just get there fast!*[/impact]",
 			"es": "[fast]¡Olvídalo! El arroyo se desbordó, todo está detenido y el ayuntamiento ya está intentando callar la situación con...[/fast][pause=300] Ah, ¿sabes qué? ¡Que se joda! ¡No importa! [impact]*¡Solo llega rápido!*[/impact]",
@@ -58,6 +61,7 @@
 		},
 		"phone_call_005": {
 			"speaker": "Paulo",
+			"image": "normal",
 			"text": "Evaristo, deixa eu te falar uma coisa...[pause=300] [pop]Eu não tô pedindo.[/pop] Ou você tá lá com a câmera em *15 minutos*, ou nem precisa passar aqui amanhã pra bater o ponto. [impact]Resolve aí.[/impact]",
 			"eng": "Evaristo, let me tell you something...[pause=300] [pop]I'm not asking.[/pop] Either you're there with the camera in *15 minutes*, or you don't even need to come here tomorrow to clock in. [impact]Decide.[/impact]",
 			"es": "Evaristo, déjame decirte algo...[pause=300] [pop]no estoy pidiendo.[/pop] O estás ahí con la cámara en *15 minutos*, o ni necesitas pasar por aquí mañana para fichar. [impact]Resuélvelo.[/impact]",
@@ -115,6 +119,7 @@
 		},
 		"cecilia_001": {
 			"speaker": "Cecilia",
+			"image": "normal",
 			"text": "Tudo bem se você precisar ir, Lyanna. Acho que vou visitar minha família.",
 			"eng": "It's okay if you need to go, Lyanna. I think I'll visit my family.",
 			"es": "Está bien si necesitas irte, Lyanna. Creo que visitaré a mi familia.",
@@ -130,6 +135,7 @@
 		},
 		"cecilia_003": {
 			"speaker": "Cecilia",
+			"image": "feliz",
 			"text": "Relaxa. A gente se vê depois. Só tenta ~não cair em nenhum córrego~ pelo caminho.",
 			"eng": "Relax. See you later. Just try ~not to fall into any creek~ on the way.",
 			"es": "Tranquila. Nos vemos luego. Solo intenta ~no caer en ningún arroyo~ en el camino.",

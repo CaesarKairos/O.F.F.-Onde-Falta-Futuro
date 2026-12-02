@@ -5,6 +5,7 @@
 	"nodes": {
 		"dialogue_001": {
 			"speaker": "Paulo",
+			"image": "normal",
 			"text": "Lyanna, eu li seu texto. [pop]Três vezes, só pra ter certeza.[/pop] [impact]*Que porra é essa?*[/impact] Eu te pedi uma matéria sobre o show e você me entrega um dossiê contra a prefeitura?",
 			"eng": "Lyanna, I read your text. [pop]Three times, just to be sure.[/pop] [impact]*What the hell is this?*[/impact] I asked you for an article about the show and you hand me a dossier against the city?",
 			"es": "Lyanna, leí tu texto. [pop]Tres veces, solo para estar seguro.[/pop] [impact]*¿Qué carajo es esto?*[/impact] Te pedí una nota sobre el show y me entregas un dossier contra la ciudad.",
@@ -20,6 +21,7 @@
 		},
 		"dialogue_003": {
 			"speaker": "Paulo",
+			"image": "normal",
 			"text": "[fast]Não, não, não. Escuta.[/fast] O evento traz patrocinador pra cidade. O prefeito libera *metade da verba* que mantém esse jornal respirando. Você acha mesmo que eu vou jogar isso na mídia por causa de uma…[pause=350] [impact]mísera enchente?[/impact]",
 			"eng": "[fast]No, no, no. Listen.[/fast] The event brings sponsors to the city. The mayor releases *half the budget* that keeps this newspaper breathing. Do you really think I'm gonna put that in the media over a...[pause=350] [impact]miserly flood?[/impact]",
 			"es": "[fast]No, no, no. Escucha.[/fast] El evento trae patrocinadores a la ciudad. El alcalde libera *la mitad del presupuesto* que mantiene este periódico respirando. ¿De verdad crees que voy a poner esto en los medios por causa de una...[pause=350] [impact]miserable inundación?[/impact]",
@@ -35,6 +37,7 @@
 		},
 		"dialogue_005": {
 			"speaker": "Paulo",
+			"image": "normal",
 			"text": "[pop]Quero que você faça seu trabalho. Reescreve isso.[/pop] [fast]Foca no evento, no impacto cultural, nessas merdas aí.[/fast] E sobre o motoqueiro...[pause=300] [whisper]'fatalidade', 'imprudência', qualquer coisa assim.[/whisper] Dá teu jeito.",
 			"eng": "[pop]I want you to do your job. Rewrite this.[/pop] [fast]Focus on the event, the cultural impact, that kind of crap.[/fast] And about the motorcyclist...[pause=300] [whisper]'fatality', 'recklessness', anything like that.[/whisper] Handle it your way.",
 			"es": "[pop]Quiero que hagas tu trabajo. Reescribe esto.[/pop] [fast]Enfócate en el evento, el impacto cultural, esas cosas.[/fast] Y sobre el motociclista...[pause=300] [whisper]'fatalidad', 'imprudencia', cualquier cosa así.[/whisper] Hazlo a tu manera.",
@@ -78,6 +81,7 @@
 		},
 		"dialogue_006": {
 			"speaker": "Paulo",
+			"image": "normal",
 			"text": "[slow]Lyanna, presta atenção no que eu tô te dizendo.[/slow] Você sobe esse texto e tá [impact]*demitida*[/impact]. [pop]Simples assim.[/pop]",
 			"eng": "[slow]Lyanna, listen to what I'm telling you.[/slow] You post this text and you're [impact]*fired*[/impact]. [pop]Simple as that.[/pop]",
 			"es": "[slow]Lyanna, presta atención a lo que te estoy diciendo.[/slow] Publicas este texto y estás [impact]*despedida*[/impact]. [pop]Así de simple.[/pop]",
@@ -93,6 +97,7 @@
 		},
 		"dialogue_008": {
 			"speaker": "Paulo",
+			"image": "normal",
 			"text": "Você acha que alguém vai contratar uma repórter que ataca os próprios patrocinadores?",
 			"eng": "Do you think anyone's gonna hire a reporter who attacks their own sponsors?",
 			"es": "¿Crees que alguien va a contratar a una reportera que ataca a sus propios patrocinadores?",
@@ -108,6 +113,7 @@
 		},
 		"dialogue_010": {
 			"speaker": "Paulo",
+			"image": "normal",
 			"text": "Você tá se ouvindo? ~'A verdade vai aparecer.'~ Isso não é filme, Lyanna. [fast]Vai postar no seu blogue pessoal pra dez pessoas lerem? Sem essa redação, ninguém nem atende tua ligação, garota.[/fast]",
 			"eng": "Are you hearing yourself? ~'The truth will come out.'~ This isn't a movie, Lyanna. [fast]Gonna post it on your personal blog for ten people to read? Without this newsroom, nobody even picks up your call, girl.[/fast]",
 			"es": "¿Te estás escuchando? ~'La verdad saldrá a la luz.'~ Esto no es una película, Lyanna. [fast]¿Vas a publicar tu blog personal para que diez personas lo lean? Sin esta redacción, nadie ni siquiera coge tu llamada, chica.[/fast]",
@@ -123,6 +129,7 @@
 		},
 		"dialogue_012": {
 			"speaker": "Paulo",
+			"image": "normal",
 			"text": "Ah, e outra coisa: esquece esse rascunho. [impact]Eu vou apagar aquilo agora.[/impact] [fast]Amanhã você me entrega uma matéria bonita, elogiando o evento e sem essa obsessão por tragédia.[/fast]",
 			"eng": "Oh, and another thing: forget that draft. [impact]I'm gonna delete it right now.[/impact] [fast]Tomorrow you deliver me a beautiful article, praising the event and without this obsession with tragedy.[/fast]",
 			"es": "Ah, y otra cosa: olvida ese borrador. [impact]Lo voy a borrar ahora mismo.[/impact] [fast]Mañana me entregas un artículo bonito, elogiando el evento y sin esta obsesión con la tragedia.[/fast]",
@@ -166,6 +173,7 @@
 		},
 		"dialogue_013": {
 			"speaker": "Paulo",
+			"image": "normal",
 			"text": "[impact]Então pronto![/impact] [impact]Acabou, Lyanna![/impact] [impact]*Você tá demitida!*[/impact] [fast]E pode esquecer essa ideia de trabalhar em outra redação depois disso, porque eu vou fazer questão de queimar o teu nome em cada veículo dessa cidade![/fast]",
 			"eng": "[impact]Then it's settled![/impact] [impact]It's over, Lyanna![/impact] [impact]*You're fired!*[/impact] [fast]And you can forget about working at another newsroom after this, because I'll make sure to burn your name in every outlet in this city![/fast]",
 			"es": "[impact]¡Entonces listo![/impact] [impact]¡Se acabó, Lyanna![/impact] [impact]*¡Estás despedida!*[/impact] [fast]Y puedes olvidar la idea de trabajar en otra redacción después de esto, porque voy a asegurarme de quemar tu nombre en cada medio de esta ciudad.[/fast]",

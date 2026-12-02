@@ -5,6 +5,7 @@
 	"nodes": {
 		"dream_001": {
 			"speaker": "José",
+			"image": "normal",
 			"text": "[slow]Lyanna…[/slow][pause=500] Lyanna?",
 			"eng": "[slow]Lyanna...[/slow][pause=500] Lyanna?",
 			"es": "[slow]Lyanna...[/slow][pause=500] ¿Lyanna?",
@@ -12,6 +13,7 @@
 		},
 		"dream_002": {
 			"speaker": "Bruno",
+			"image": "normal",
 			"text": "Lya, [impact]*acorda!*[/impact]",
 			"eng": "Lya, [impact]*wake up!*[/impact]",
 			"es": "¡Lya, [impact]*despierta!*[/impact]",
@@ -27,6 +29,7 @@
 		},
 		"dialogue_002": {
 			"speaker": "Bruno",
+			"image": "confuso",
 			"text": "Do que você me chamou? Tá ~sonhando acordada~?",
 			"eng": "What did you just call me? Are you ~daydreaming~?",
 			"es": "¿Cómo me llamaste? ¿Estás ~soñando despierta~?",
@@ -42,6 +45,7 @@
 		},
 		"dialogue_004": {
 			"speaker": "Bruno",
+			"image": "normal",
 			"text": "A *Cecília* tá lá na sala te esperando.",
 			"eng": "*Cecília* is waiting for you in the living room.",
 			"es": "*Cecilia* te espera en la sala.",
@@ -77,6 +81,7 @@
 		},
 		"birthday_path_002": {
 			"speaker": "Bruno",
+			"image": "normal",
 			"text": "Esqueceu que é o *aniversário* dela? Ela veio direto do *Terminal* e tá esperando lá na sala.",
 			"eng": "Forgot it's her *birthday*? She came straight from the *Terminal* and is waiting in the living room.",
 			"es": "¿Te olvidaste de que es su *cumpleaños*? Vino directo del *Terminal* y está esperando en la sala.",
@@ -93,6 +98,7 @@
 		},
 		"birthday_path_004": {
 			"speaker": "Bruno",
+			"image": "confuso",
 			"text": "[pop]Com…?[/pop]",
 			"eng": "[pop]With...?[/pop]",
 			"es": "[pop]¿Con...?[/pop]",
@@ -116,6 +122,7 @@
 		},
 		"already_going_002": {
 			"speaker": "Bruno",
+			"image": "normal",
 			"text": "Você esqueceu que ela ia vir, ~né~? Você até prometeu um *café* pra ela.",
 			"eng": "You forgot she was coming, ~didn't you~? You even promised her a *coffee*.",
 			"es": "¿Te olvidaste de que iba a venir? Incluso le prometiste un *café*.",
@@ -131,6 +138,7 @@
 		},
 		"already_going_004": {
 			"speaker": "Bruno",
+			"image": "confuso",
 			"text": "[pop]Com…?[/pop]",
 			"eng": "[pop]With...?[/pop]",
 			"es": "[pop]¿Con...?[/pop]",

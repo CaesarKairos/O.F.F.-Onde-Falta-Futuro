@@ -5,6 +5,7 @@
 	"nodes": {
 		"phone_001": {
 			"speaker": "Paulo",
+			"image": "normal",
 			"text": "Lyanna? Finalmente. [fast]Foco aqui, esquece essa chuva, isso não rende nada.[/fast]",
 			"eng": "Lyanna? Finally. [fast]Focus here, forget about the rain, that doesn't get anything done.[/fast]",
 			"es": "¿Lyanna? Por fin. [fast]Concéntrate aquí, olvida la lluvia, eso no sirve para nada.[/fast]",
@@ -20,6 +21,7 @@
 		},
 		"phone_003": {
 			"speaker": "Paulo",
+			"image": "normal",
 			"text": "[pop]Não, não, não.[/pop] Presta atenção. Consegui uma *exclusiva*. O produtor daquele show do ano passado quer repetir a dose. [fast]Vai ser o maior festival de música que essa periferia já viu.[/fast]",
 			"eng": "[pop]No, no, no.[/pop] Listen up. I got an *exclusive*. The producer of that show last year wants to do it again. [fast]It's gonna be the biggest music festival this outskirts has ever seen.[/fast]",
 			"es": "[pop]No, no, no.[/pop] Escúchame. Conseguí una *exclusiva*. El productor de ese show del año pasado quiere repetir la historia. [fast]Será el mayor festival de música que ha visto este barrio.[/fast]",
@@ -35,6 +37,7 @@
 		},
 		"phone_005": {
 			"speaker": "Paulo",
+			"image": "normal",
 			"text": "[pop]Não importa, cara.[/pop] [fast]Deixa de ser negativa. Quero uma matéria bonita, bem escrita, exaltando o evento.[/fast]",
 			"eng": "[pop]Doesn't matter, man.[/pop] [fast]Stop being negative. I want a beautiful article, well written, praising the event.[/fast]",
 			"es": "[pop]No importa, amigo.[/pop] [fast]Deja de ser negativo. Quiero un artículo bonito, bien escrito, ensalzando el evento.[/fast]",
@@ -95,6 +98,7 @@
 		},
 		"phone_006": {
 			"speaker": "Paulo",
+			"image": "normal",
 			"text": "Lyanna, eu não tô abrindo debate. [pop]Só faz. E faz direito,[/pop] porque eu não vou passar pano se vier meia-boca. [impact]Não me decepciona.[/impact]",
 			"eng": "Lyanna, I'm not opening a debate. [pop]Just do it. And do it right,[/pop] because I won't cover up for half-baked work. [impact]Don't disappoint me.[/impact]",
 			"es": "Lyanna, no estoy abriendo un debate. [pop]Hazlo. Y hazlo bien,[/pop] porque no voy a tapar un trabajo mediocre. [impact]No me decepciones.[/impact]",

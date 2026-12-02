@@ -5,6 +5,7 @@
 	"nodes": {
 		"cecilia_001": {
 			"speaker": "cecilia",
+			"image": "feliz",
 			"text": "[pop]Finalmente resolveu aparecer![/pop] Achei que tinha esquecido de mim.",
 			"eng": "[pop]Finally showed up![/pop] I thought you forgot about me.",
 			"es": "[pop]¡Por fin apareció![/pop] Pensé que me habías olvidado.",
@@ -21,6 +22,7 @@
 		},
 		"cecilia_003": {
 			"speaker": "cecilia",
+			"image": "confusa",
 			"text": "Tá com essa cara de sono por quê? Ontem foi dia pesado no jornal?",
 			"eng": "Why do you look so sleepy? Was yesterday a busy day at the newspaper?",
 			"es": "¿Por qué tienes esa cara de sueño? ¿Ayer fue un día pesado en el periódico?",
@@ -36,6 +38,7 @@
 		},
 		"cecilia_005": {
 			"speaker": "cecilia",
+			"image": "confusa",
 			"text": "[impact]*Um caos!*[/impact] A entrada pra cidade tava parecendo uma piscina.",
 			"eng": "[impact]*A mess!*[/impact] The city entrance looked like a swimming pool.",
 			"es": "[impact]*¡Un caos!*[/impact] La entrada a la ciudad parecía una piscina.",
@@ -51,6 +54,7 @@
 		},
 		"cecilia_007": {
 			"speaker": "cecilia",
+			"image": "confusa",
 			"text": "[slow]É...[/slow][pause=350] você não tá ~esquecendo de nada~, não?",
 			"eng": "[slow]Yeah...[/slow][pause=350] you're not ~forgetting anything~, are you?",
 			"es": "[slow]Sí...[/slow][pause=350] no estás ~olvidando nada~, ¿verdad?",
@@ -97,6 +101,7 @@
 		},
 		"birthday_003": {
 			"speaker": "cecilia",
+			"image": "normal",
 			"text": "Obrigado amiga. Mas vem cá,[pause=250] [slow]eu sei que hoje é um dia complicado pra você também, né?[/slow]",
 			"eng": "Thanks, friend. But come here,[pause=250] [slow]I know today is a hard day for you too, right?[/slow]",
 			"es": "Gracias, amiga. Pero ven aquí,[pause=250] [slow]sé que hoy también es un día difícil para ti, ¿verdad?[/slow]",
@@ -128,6 +133,7 @@
 		},
 		"forgetful_002": {
 			"speaker": "cecilia",
+			"image": "confusa",
 			"text": "[pop]Lyanna Costa Evaristo...[/pop] olha a *data* no seu celular [impact]agora![/impact]",
 			"eng": "[pop]Lyanna Costa Evaristo...[/pop] check the *date* on your phone [impact]now![/impact]",
 			"es": "[pop]Lyanna Costa Evaristo...[/pop] mira la *fecha* en tu celular [impact]ahora mismo.[/impact]",
@@ -143,6 +149,7 @@
 		},
 		"forgetful_004": {
 			"speaker": "cecilia",
+			"image": "normal",
 			"text": "[slow]Sim, eu sei. Te desculpo por ter esquecido.[/slow] Podemos falar sobre isso depois, se você quiser.",
 			"eng": "[slow]Yes, I know. I forgive you for forgetting.[/slow] We can talk about it later, if you want.",
 			"es": "[slow]Sí, lo sé. Te perdono por olvidarlo.[/slow] Podemos hablar de eso después, si quieres.",
