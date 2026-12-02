@@ -11,6 +11,7 @@ func _ready() -> void:
 	await get_tree().process_frame
 
 	_test_portraits(message_ui)
+	_test_portrait_alignment(message_ui)
 	_test_dialogue_images()
 
 	message_ui.show_dialogue("Bruno: [impact]*ACORDA!*[/impact] Tá ~sonhando~?")
@@ -79,6 +80,16 @@ func _test_portraits(message_ui) -> void:
 	assert_equal(message_ui.portrait.texture, message_ui.portraits["cecilia"]["normal"], "Cecilia falls back to static portrait")
 	message_ui.set_portrait("")
 	assert_true(not message_ui.portrait.visible, "unknown character hides portrait")
+
+
+func _test_portrait_alignment(message_ui) -> void:
+	for character in message_ui.portraits:
+		var character_portraits: Dictionary = message_ui.portraits[character]
+		for expression in character_portraits:
+			var texture: Texture2D = character_portraits[expression]
+			var image := texture.get_image()
+			assert_equal(image.get_size(), Vector2i(1024, 1024), "%s/%s uses standard canvas" % [character, expression])
+			assert_equal(image.get_used_rect().end.y, 820, "%s/%s meets portrait baseline" % [character, expression])
 
 
 func _test_dialogue_images() -> void:

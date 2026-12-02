@@ -348,12 +348,8 @@ func set_portrait(character_name: String, expression: String = DEFAULT_PORTRAIT_
 	portrait.texture = character_portraits.get(expression_key)
 	portrait.visible = portrait.texture != null
 
-	# As novas expressões da Lyanna são pixel art; os retratos legados não são.
-	portrait.texture_filter = (
-		CanvasItem.TEXTURE_FILTER_NEAREST
-		if character_key == "lyanna"
-		else CanvasItem.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
-	)
+	# Todos os retratos atuais são pixel art e compartilham o mesmo enquadramento.
+	portrait.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 
 # ============================================================
 # SHOW MESSAGE
