@@ -314,7 +314,6 @@ locked_message_both_en = "I still need to get my *camera* and find a *memory car
 locked_message_both_es = "Todavía necesito recoger mi *cámara* y encontrar una *tarjeta de memoria* antes de salir."
 
 [node name="Cecilia" parent="." unique_id=15208082 instance=ExtResource("6_mjf1v")]
-visible = false
 position = Vector2(847, 542)
 second_dialogue_after_flag = ""
 hide_during_dialogue = false

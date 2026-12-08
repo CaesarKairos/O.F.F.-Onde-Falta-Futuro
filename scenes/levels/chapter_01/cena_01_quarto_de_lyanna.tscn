@@ -104,7 +104,7 @@ required_flag = "talked_to_bruno"
 [node name="camera" parent="Interagiveis" unique_id=1508760085 instance=ExtResource("9_3vf36")]
 position = Vector2(384, 392)
 scale = Vector2(0.375, 0.375)
-required_flag = "received_paulo_call"
+required_flag = "talked_to_bruno"
 
 [node name="Quadro do pai" parent="Interagiveis" unique_id=2029588542 instance=ExtResource("10_eaika")]
 position = Vector2(759.99994, 208)

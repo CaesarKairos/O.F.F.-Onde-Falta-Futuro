@@ -47,7 +47,13 @@ func _process(_delta):
 		var ui = get_tree().get_first_node_in_group("message_ui")
 
 		if ui:
-			if GameState.has_item("cartao_memoria"):
+			if not GameState.has_flag("received_paulo_call"):
+				ui.show_message(
+					"Minha *câmera*. Melhor levar comigo; nunca sei quando pode aparecer uma boa história.",
+					"My *camera*. Better take it with me; I never know when a good story might come up.",
+					"Mi *cámara*. Mejor llevarla conmigo; nunca sé cuándo puede aparecer una buena historia."
+				)
+			elif GameState.has_item("cartao_memoria"):
 				if GameState.has_flag("talked_to_cecilia_kitchen"):
 					ui.show_message(
 						"A *câmera* e o *cartão de memória* estão comigo. [pop]Agora sim[/pop] posso sair.",

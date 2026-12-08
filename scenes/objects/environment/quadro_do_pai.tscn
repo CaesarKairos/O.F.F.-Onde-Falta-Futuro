@@ -12,6 +12,9 @@ message = "“[slow]A casa ainda parece *vazia demais* hoje,[/slow][pause=500] [
 message_en = "“[slow]The house still feels *too empty* today,[/slow][pause=500] [whisper]even after all these years without you…[/whisper]”"
 message_es = "“[slow]La casa todavía parece *demasiado vacía* hoy,[/slow][pause=500] [whisper]incluso después de años sin usted…[/whisper]”"
 
+[node name="InteractionIcon" parent="." index="0" unique_id=832703344]
+position = Vector2(432.99997, 276)
+
 [node name="Sprite2D" parent="." index="1" unique_id=389972176]
 visible = false
 texture = ExtResource("2_1n67d")
