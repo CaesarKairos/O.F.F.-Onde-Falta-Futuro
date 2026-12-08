@@ -5,8 +5,8 @@
 [ext_resource type="Shader" uid="uid://d1j3ns8mc8g66" path="res://shaders/granulacao.gdshader" id="3_72e1f"]
 [ext_resource type="PackedScene" uid="uid://bvipaiyrwp280" path="res://scenes/objects/environment/ground.tscn" id="3_k20le"]
 [ext_resource type="Shader" uid="uid://dniwj1ur2mham" path="res://shaders/vinheta.gdshader" id="4_3pwwm"]
+[ext_resource type="Texture2D" uid="uid://q42muxwtaahg" path="res://assets/art/environment/backgrounds/novo_fundo_sala.png" id="4_fdlge"]
 [ext_resource type="PackedScene" uid="uid://c3vjqo1wjetva" path="res://scenes/objects/environment/parede.tscn" id="4_mjf1v"]
-[ext_resource type="Texture2D" uid="uid://bbhtul2bs2s8w" path="res://assets/art/environment/backgrounds/novo_fundo_sala.png" id="4_qya00"]
 [ext_resource type="PackedScene" uid="uid://blkpsykgd1pfa" path="res://scenes/levels/chapter_01/door.tscn" id="5_k20le"]
 [ext_resource type="PackedScene" uid="uid://dl3watr004k4y" path="res://scenes/actors/cecilia/cecilia.tscn" id="6_mjf1v"]
 [ext_resource type="PackedScene" uid="uid://bcdymrhjt1eix" path="res://scenes/ui/inventory/inventory_ui.tscn" id="8_cc8ic"]
@@ -14,8 +14,7 @@
 [ext_resource type="PackedScene" path="res://scenes/objects/skate.tscn" id="10_skate"]
 [ext_resource type="PackedScene" uid="uid://eeoowf38oewg" path="res://scenes/ui/pause/pause.tscn" id="11_2scvg"]
 [ext_resource type="Texture2D" uid="uid://bf55a8i63w6ch" path="res://assets/art/environment/props/aquario.png" id="11_72e1f"]
-[ext_resource type="Texture2D" uid="uid://c5i2llqchiyao" path="res://assets/art/environment/backgrounds/Sofá 1.png" id="15_ohmhr"]
-[ext_resource type="Texture2D" uid="uid://dw46s2b4hiqhs" path="res://assets/art/environment/backgrounds/poltrona 2.png" id="16_o46lp"]
+[ext_resource type="Texture2D" uid="uid://cmpkp2c62yb8o" path="res://assets/art/environment/props/sofa_sala.png" id="15_32a68"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_irhqx"]
 shader = ExtResource("3_72e1f")
@@ -225,7 +224,6 @@ animations = [{
 [node name="cena 2 - Sala" type="Node2D" unique_id=826757347]
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2052859525]
-visible = false
 
 [node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1404542285]
 material = SubResource("ShaderMaterial_irhqx")
@@ -248,7 +246,7 @@ mouse_filter = 2
 
 [node name="Cenário3Sala(2)" type="Sprite2D" parent="." unique_id=685257340]
 position = Vector2(640, 360)
-texture = ExtResource("4_qya00")
+texture = ExtResource("4_fdlge")
 
 [node name="SpawnPoints" type="Node2D" parent="." unique_id=1078932629]
 
@@ -262,7 +260,7 @@ position = Vector2(33, 470)
 position = Vector2(-4, 104)
 
 [node name="Aquario" type="AnimatedSprite2D" parent="." unique_id=847061253]
-position = Vector2(1052, 470.00003)
+position = Vector2(835.0001, 429)
 scale = Vector2(0.13574222, 0.13574222)
 sprite_frames = SubResource("SpriteFrames_yrhwa")
 autoplay = "default"
@@ -316,16 +314,14 @@ locked_message_both_en = "I still need to get my *camera* and find a *memory car
 locked_message_both_es = "Todavía necesito recoger mi *cámara* y encontrar una *tarjeta de memoria* antes de salir."
 
 [node name="Cecilia" parent="." unique_id=15208082 instance=ExtResource("6_mjf1v")]
+visible = false
 position = Vector2(847, 542)
+second_dialogue_after_flag = ""
 hide_during_dialogue = false
 
 [node name="pause" parent="." unique_id=1491077779 instance=ExtResource("11_2scvg")]
 position = Vector2(14, 45)
 
-[node name="Sofá1" type="Sprite2D" parent="." unique_id=1489708917]
-position = Vector2(270, 640)
-texture = ExtResource("15_ohmhr")
-
-[node name="Poltrona2" type="Sprite2D" parent="." unique_id=420624786]
-position = Vector2(544, 620)
-texture = ExtResource("16_o46lp")
+[node name="SofaSala" type="Sprite2D" parent="." unique_id=504879732]
+position = Vector2(245, 532)
+texture = ExtResource("15_32a68")
