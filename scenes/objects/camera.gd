@@ -42,13 +42,26 @@ func _process(_delta):
 		return
 
 	if player_near and Input.is_action_just_pressed("interact"):
+		GameState.add_item("camera")
 
 		var ui = get_tree().get_first_node_in_group("message_ui")
 
 		if ui:
-			ui.show_message(message, message_en, message_es)
-
-		GameState.add_item("camera")
+			if GameState.has_item("cartao_memoria"):
+				if GameState.has_flag("talked_to_cecilia_kitchen"):
+					ui.show_message(
+						"A *câmera* e o *cartão de memória* estão comigo. [pop]Agora sim[/pop] posso sair.",
+						"I have the *camera* and the *memory card*. [pop]Now[/pop] I can leave.",
+						"Tengo la *cámara* y la *tarjeta de memoria*. [pop]Ahora sí[/pop] puedo salir."
+					)
+				else:
+					ui.show_message(
+						"Já estou com a *câmera* e o *cartão*. Só preciso terminar de falar com a *Cecília*.",
+						"I have the *camera* and the *card*. I just need to finish talking to *Cecilia*.",
+						"Ya tengo la *cámara* y la *tarjeta*. Solo necesito terminar de hablar con *Cecilia*."
+					)
+			else:
+				ui.show_message(message, message_en, message_es)
 
 		queue_free()
 

@@ -9,6 +9,7 @@ extends Area2D
 # Segunda interação: se preenchido, a segunda vez que o jogador interagir
 # (após o primeiro diálogo terminar) inicia este nó do mesmo JSON.
 @export var second_dialogue_id := ""
+@export var second_dialogue_after_flag := ""
 
 # Progressão configurável por instância.
 @export var required_story_stage := 1
@@ -37,6 +38,12 @@ var _followup_started := false
 
 
 func _ready() -> void:
+	# O estágio configurado representa o mínimo necessário para esta instância.
+	# Assim, carregar uma cena cedo demais não permite pular diálogos anteriores.
+	if GameState.story_stage < required_story_stage:
+		queue_free()
+		return
+
 	# Se a flag que faz a Cecília desaparecer já estiver definida,
 	# remove esta instância da cena.
 	if hide_after_flag != "" and GameState.has_flag(hide_after_flag):
@@ -48,6 +55,15 @@ func _ready() -> void:
 	if show_after_flag != "" and not GameState.has_flag(show_after_flag):
 		queue_free()
 		return
+
+	# Ao recarregar a cena depois do primeiro diálogo, retoma no segundo em vez
+	# de repetir um acontecimento já concluído (como a ligação de Paulo).
+	if (
+		second_dialogue_id != ""
+		and second_dialogue_after_flag != ""
+		and GameState.has_flag(second_dialogue_after_flag)
+	):
+		already_interacted = true
 
 	# Configura o ícone de interação.
 	icon.visible = false

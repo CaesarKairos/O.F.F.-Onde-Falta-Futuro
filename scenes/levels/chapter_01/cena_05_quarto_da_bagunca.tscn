@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b83kpbkeqfegc"]
 
-[ext_resource type="Texture2D" uid="uid://dh8vv8vlsoioi" path="res://assets/art/environment/backgrounds/Cenário  5 - Quarto da bagunça.png" id="1_bg5"]
+[ext_resource type="Texture2D" uid="uid://caesyyej5qk56" path="res://assets/art/environment/backgrounds/novo_fundo_quarto_bagunca.png" id="1_bg5"]
 [ext_resource type="Script" uid="uid://whik0hfwk1c1" path="res://scenes/levels/chapter_01/cena_05_quarto_da_bagunca.gd" id="1_unfju"]
 [ext_resource type="Shader" uid="uid://d1j3ns8mc8g66" path="res://shaders/granulacao.gdshader" id="2_7mbnm"]
 [ext_resource type="PackedScene" uid="uid://bvipaiyrwp280" path="res://scenes/objects/environment/ground.tscn" id="2_grnd"]
@@ -62,14 +62,12 @@ use_parent_material = true
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 1.0
-offset_right = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
 [node name="Ground" parent="." unique_id=1031428971 instance=ExtResource("2_grnd")]
-position = Vector2(1, 123)
+position = Vector2(1, 108)
 
 [node name="parede" parent="." unique_id=724063228 instance=ExtResource("3_pare")]
 
@@ -86,6 +84,7 @@ position = Vector2(125, 604)
 texture = ExtResource("11_fvbvk")
 
 [node name="Player" parent="." unique_id=1782616721 instance=ExtResource("6_play")]
+visible = false
 z_index = 10
 position = Vector2(308, 505)
 

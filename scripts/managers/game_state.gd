@@ -29,6 +29,13 @@ func has_flag(flag_name: String) -> bool:
 
 var inventory: Array = []
 
+func reset_progress() -> void:
+	chapter = 1
+	scene = 1
+	story_stage = 0
+	flags.clear()
+	inventory.clear()
+
 func add_item(item_name: String) -> void:
 	if item_name not in inventory:
 		inventory.append(item_name)

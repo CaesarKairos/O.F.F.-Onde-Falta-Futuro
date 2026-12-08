@@ -106,6 +106,7 @@ position = Vector2(631, 525)
 dialogue_path = "res://data/dialogues/chapter_01/chapter_01_scene_03.json"
 start_dialogue_id = "kitchen_001"
 second_dialogue_id = "cecilia_001"
+second_dialogue_after_flag = "received_paulo_call"
 required_story_stage = 2
 show_after_flag = "talked_to_cecilia"
 hide_after_flag = ""

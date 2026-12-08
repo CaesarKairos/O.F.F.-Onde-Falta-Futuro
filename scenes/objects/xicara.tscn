@@ -22,7 +22,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_bhggm")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }]
@@ -54,7 +54,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_3otwm")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }]
@@ -73,6 +73,7 @@ autoplay = "default"
 frame_progress = 0.981709
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=389972176]
+visible = false
 position = Vector2(400.19998, 332.8)
 scale = Vector2(0.07946435, 0.086363636)
 texture = ExtResource("3_kyxht")

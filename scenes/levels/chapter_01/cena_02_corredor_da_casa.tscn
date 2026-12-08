@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b8j6rsuxes3xb"]
 
-[ext_resource type="Texture2D" uid="uid://c4ijj00md3sl6" path="res://assets/art/environment/backgrounds/Cenário  2 - Corredor (1).png" id="1_hcpcc"]
+[ext_resource type="Texture2D" uid="uid://b42yvkp6c3mj2" path="res://assets/art/environment/backgrounds/novo_fundo_corredor.png" id="1_xprxw"]
 [ext_resource type="Shader" uid="uid://d1j3ns8mc8g66" path="res://shaders/granulacao.gdshader" id="2_h114p"]
 [ext_resource type="PackedScene" uid="uid://bvipaiyrwp280" path="res://scenes/objects/environment/ground.tscn" id="2_xuydn"]
 [ext_resource type="PackedScene" uid="uid://c3vjqo1wjetva" path="res://scenes/objects/environment/parede.tscn" id="3_07diw"]
@@ -35,7 +35,7 @@ position = Vector2(1120, 466)
 
 [node name="Cenário2Corredor(1)" type="Sprite2D" parent="." unique_id=737547993]
 position = Vector2(640, 360)
-texture = ExtResource("1_hcpcc")
+texture = ExtResource("1_xprxw")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2115579230]
 
@@ -84,13 +84,17 @@ position = Vector2(-16, 118)
 position = Vector2(1213, 335)
 destination_scene = "res://scenes/levels/chapter_01/cena_05_quarto_da_bagunca.tscn"
 destination_spawn = "Entrando"
+required_flag = "received_paulo_call"
 required_item = "chave_bagunca"
 open_flag = "bagunca_door_open"
 consume_item = "chave_bagunca"
 set_flag_on_use = "bagunca_door_open"
-locked_message_pt = "Talvez tenha um *cartão de memória* aqui, mas estou sem a *chave*."
-locked_message_en = "There might be a *memory card* in there, but I don't have the *key*."
-locked_message_es = "Quizás haya una *tarjeta de memoria* ahí, pero no tengo la *llave*."
+locked_message_pt = "Não tenho motivo para mexer nesse quarto agora."
+locked_message_en = "I have no reason to go through this room right now."
+locked_message_es = "No tengo motivos para revisar este cuarto ahora."
+locked_message_item1_pt = "Talvez tenha um *cartão de memória* aqui, mas estou sem a *chave*."
+locked_message_item1_en = "There might be a *memory card* in there, but I don't have the *key*."
+locked_message_item1_es = "Quizás haya una *tarjeta de memoria* ahí, pero no tengo la *llave*."
 
 [node name="InventoryUI" parent="." unique_id=798084268 instance=ExtResource("6_xuydn")]
 

@@ -44,6 +44,9 @@ var destination_spawn := ""
 @export var locked_message_item2_pt := ""
 @export var locked_message_item2_en := ""
 @export var locked_message_item2_es := ""
+@export var locked_message_both_pt := ""
+@export var locked_message_both_en := ""
+@export var locked_message_both_es := ""
 
 var player_inside := false
 
@@ -88,15 +91,19 @@ func _process(_delta):
 			_show_locked_message("req")
 			return
 
-		# Verifica required_item.
-		if not is_open and required_item != "" and not GameState.has_item(required_item):
 
+		var missing_item_1 := required_item != "" and not GameState.has_item(required_item)
+		var missing_item_2 := required_item_2 != "" and not GameState.has_item(required_item_2)
+
+		if not is_open and missing_item_1 and missing_item_2:
+			_show_locked_message("both")
+			return
+
+		if not is_open and missing_item_1:
 			_show_locked_message("item1")
 			return
 
-		# Verifica required_item_2.
-		if not is_open and required_item_2 != "" and not GameState.has_item(required_item_2):
-
+		if not is_open and missing_item_2:
 			_show_locked_message("item2")
 			return
 
@@ -150,6 +157,10 @@ func _show_locked_message(which: String) -> void:
 		msg_pt = locked_message_item2_pt
 		msg_en = locked_message_item2_en
 		msg_es = locked_message_item2_es
+	elif which == "both" and locked_message_both_pt != "":
+		msg_pt = locked_message_both_pt
+		msg_en = locked_message_both_en
+		msg_es = locked_message_both_es
 
 	if msg_pt == "" and msg_en == "" and msg_es == "":
 		return

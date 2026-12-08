@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://d3oppl00dbo7s" path="res://assets/art/environment/props/quadro.sem.png" id="2_anglw"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_cv0ee"]
-size = Vector2(150, 171)
+size = Vector2(103, 171)
 
 [node name="quadro investigativo" unique_id=15208082 instance=ExtResource("1_cv0ee")]
 message = "“[fast]Preciso coletar logo o *relato* do pessoal que mora perto de onde ele morreu.[/fast][pause=300] Aquela empresa tá jogando sujo pra abafar o caso, [pop]não posso deixar esse caso ser tratado como 'só mais uma segunda-feira normal'.[/pop]”"
@@ -20,7 +20,7 @@ scale = Vector2(0.405, 0.405)
 texture = ExtResource("2_anglw")
 
 [node name="CollisionShape2D" parent="." index="2" unique_id=1838995647]
-position = Vector2(388, 360)
+position = Vector2(411.5, 360)
 shape = SubResource("RectangleShape2D_cv0ee")
 
 [node name="AnimatedSprite2D" parent="." index="3" unique_id=2099137764]
