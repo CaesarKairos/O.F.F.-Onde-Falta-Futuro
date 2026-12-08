@@ -15,6 +15,7 @@
 [ext_resource type="Texture2D" uid="uid://b6gl2hahypxo7" path="res://assets/art/environment/props/cortina quarto.png" id="11_7ninf"]
 [ext_resource type="PackedScene" uid="uid://c1mx87v3u5ucv" path="res://scenes/objects/quadro_investigativo.tscn" id="11_eaika"]
 [ext_resource type="PackedScene" uid="uid://l2d174tf486j" path="res://scenes/objects/livros.tscn" id="12_0jlay"]
+[ext_resource type="Texture2D" uid="uid://djsrpti8kuoan" path="res://assets/art/environment/props/cama_quarto_lyanna.png" id="12_hdxpj"]
 [ext_resource type="Shader" uid="uid://dniwj1ur2mham" path="res://shaders/vinheta.gdshader" id="14_3a18n"]
 [ext_resource type="PackedScene" uid="uid://ckpw1h8pg4jmw" path="res://scenes/objects/discos.tscn" id="16_rfcjc"]
 [ext_resource type="Shader" uid="uid://d1j3ns8mc8g66" path="res://shaders/granulacao.gdshader" id="17_rfcjc"]
@@ -70,6 +71,7 @@ position = Vector2(148, 476)
 position = Vector2(1200, 476)
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=740594841]
+visible = false
 color = Color(0.81064117, 0.8568788, 0.92090845, 1)
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=961949827]
@@ -87,6 +89,10 @@ position = Vector2(280.5, 350.23)
 scale = Vector2(0.422, 0.422)
 sprite_frames = SubResource("SpriteFrames_ltw6g")
 autoplay = "default"
+
+[node name="Cama" type="Sprite2D" parent="Interagiveis" unique_id=1329077772]
+position = Vector2(274, 528)
+texture = ExtResource("12_hdxpj")
 
 [node name="Xicara" parent="Interagiveis" unique_id=15208082 instance=ExtResource("4_6jiev")]
 position = Vector2(384, 200)

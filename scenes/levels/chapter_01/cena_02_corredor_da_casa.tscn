@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b8j6rsuxes3xb"]
 
-[ext_resource type="Texture2D" uid="uid://b42yvkp6c3mj2" path="res://assets/art/environment/backgrounds/novo_fundo_corredor.png" id="1_xprxw"]
+[ext_resource type="Texture2D" uid="uid://dejuygvg8tu54" path="res://assets/art/environment/backgrounds/novo_fundo_corredor.png" id="1_xprxw"]
 [ext_resource type="Shader" uid="uid://d1j3ns8mc8g66" path="res://shaders/granulacao.gdshader" id="2_h114p"]
 [ext_resource type="PackedScene" uid="uid://bvipaiyrwp280" path="res://scenes/objects/environment/ground.tscn" id="2_xuydn"]
 [ext_resource type="PackedScene" uid="uid://c3vjqo1wjetva" path="res://scenes/objects/environment/parede.tscn" id="3_07diw"]

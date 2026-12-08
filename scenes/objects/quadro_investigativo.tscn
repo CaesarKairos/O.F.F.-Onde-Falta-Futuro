@@ -12,7 +12,8 @@ message_en = "“[fast]I need to get *statements* soon from people who live near
 message_es = "“[fast]Necesito recoger pronto el *relato* de la gente que vive cerca de donde murió.[/fast][pause=300] Esa empresa está jugando sucio para ocultar el caso, [pop]no puedo dejar que este caso se trate como 'solo otro lunes normal'.[/pop]”"
 
 [node name="InteractionIcon" parent="." index="0" unique_id=832703344]
-position = Vector2(455.99997, 224)
+position = Vector2(412, 232.00002)
+scale = Vector2(0.10156248, 0.1504688)
 
 [node name="Sprite2D" parent="." index="1" unique_id=389972176]
 visible = false
