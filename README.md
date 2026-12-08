@@ -6,7 +6,7 @@ Consulte [a arquitetura do projeto](docs/project_structure.md) antes de adiciona
   <img src="https://img.shields.io/badge/Status-Em_Desenvolvimento-orange?style=flat-square" alt="Status">
   <img src="https://img.shields.io/badge/Engine-Godot-blue?style=flat-square&logo=godot-engine&logoColor=white" alt="Godot">
   <img src="https://img.shields.io/badge/Licen%C3%A7a-Propriet%C3%A1ria-red?style=flat-square" alt="Licença Proprietária">
-  <img src="https://img.shields.io/badge/C%C3%B3digo-Fechado_/_Closed__Source-black?style=flat-square" alt="Código Fechado">
+  <img src="https://img.shields.io/badge/C%C3%B3digo-Fonte_Dispon%C3%ADvel-black?style=flat-square" alt="Código-fonte disponível">
 </p>
 
 ## 📋 Sobre o Projeto
@@ -45,9 +45,11 @@ O projeto encontra-se **Em desenvolvimento**. O foco atual da equipe está na co
 
 ## 🔒 Licença e Direitos Autorais
 
-Este é um projeto de caráter **acadêmico e proprietário**. Todos os direitos sobre a história, roteiro, diálogos, artes conceituais em pixel art e código de desenvolvimento são reservados aos autores listados acima. 
+Este é um projeto de caráter **acadêmico, proprietário e source-available**. O código pode ser visualizado para transparência, demonstração acadêmica e estudo pessoal, mas isso não concede permissão para reutilizá-lo ou redistribuí-lo. Todos os direitos sobre a história, roteiro, diálogos, personagens, artes e código de desenvolvimento são reservados aos autores e desenvolvedores do projeto.
 
-* **Não é permitida** a reprodução, distribuição, modificação ou engenharia reversa de qualquer recurso ou código contido neste repositório sem a autorização expressa e por escrito do comitê de autores da *Escola Estadual Profª Maria Aparecida Félix Porto*.
+É permitido jogar, publicar vídeos e transmissões, produzir análises e criar fan art não comercial, observadas as condições da licença. Não é permitida a reutilização do código ou dos assets, a redistribuição do jogo nem sua exploração em outros produtos sem autorização prévia e escrita.
+
+Consulte os termos completos em [LICENSE.md](LICENSE.md).
 
 ---
 <p align="center">
