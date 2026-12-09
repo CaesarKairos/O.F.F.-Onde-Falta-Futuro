@@ -31,6 +31,15 @@ func save_achievements(achievement_ids: Array[String]) -> void:
 	file.store_string(JSON.stringify({"unlocked": achievement_ids}, "\t"))
 
 
+func clear_achievements() -> void:
+	if not FileAccess.file_exists(ACHIEVEMENTS_PATH):
+		return
+
+	var error := DirAccess.remove_absolute(ProjectSettings.globalize_path(ACHIEVEMENTS_PATH))
+	if error != OK:
+		push_warning("Não foi possível limpar as conquistas de teste.")
+
+
 func load_achievements() -> Array[String]:
 	var result: Array[String] = []
 	if not FileAccess.file_exists(ACHIEVEMENTS_PATH):

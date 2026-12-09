@@ -6,6 +6,9 @@ const ACHIEVEMENTS_PATH := "res://data/achievements/achievements.json"
 const TOAST_SCENE := preload("res://scenes/ui/achievements/achievement_toast.tscn")
 const TITLE_MAX_LENGTH := 32
 const DESCRIPTION_MAX_LENGTH := 52
+# Durante os testes, cada nova execução pode desbloquear as conquistas novamente.
+# Mude para false quando o progresso precisar persistir entre execuções do jogo.
+const RESET_ACHIEVEMENTS_ON_START := true
 
 var definitions: Dictionary = {}
 var unlocked: Array[String] = []
@@ -16,6 +19,8 @@ var toast
 
 func _ready() -> void:
 	_load_definitions()
+	if RESET_ACHIEVEMENTS_ON_START:
+		SaveManager.clear_achievements()
 	unlocked.assign(SaveManager.load_achievements())
 
 	toast = TOAST_SCENE.instantiate()
