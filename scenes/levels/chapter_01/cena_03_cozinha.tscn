@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bghxvgdybain6"]
 
-[ext_resource type="Texture2D" uid="uid://b0ve0ey0pdxoq" path="res://assets/art/environment/backgrounds/Cenário  4 - Cozinha.png" id="1_84w6f"]
+[ext_resource type="Texture2D" uid="uid://c60uko1kyocjb" path="res://assets/art/environment/backgrounds/novo_fundo_cozinha.png" id="1_tdqr1"]
 [ext_resource type="PackedScene" uid="uid://bvipaiyrwp280" path="res://scenes/objects/environment/ground.tscn" id="2_d4uk0"]
 [ext_resource type="Shader" uid="uid://d1j3ns8mc8g66" path="res://shaders/granulacao.gdshader" id="2_n0q35"]
 [ext_resource type="Shader" uid="uid://dniwj1ur2mham" path="res://shaders/vinheta.gdshader" id="3_4qcon"]
@@ -14,6 +14,7 @@
 [ext_resource type="PackedScene" uid="uid://dwryj7m14bx1c" path="res://scenes/objects/porta_chaves.tscn" id="9_chav"]
 [ext_resource type="PackedScene" path="res://scenes/objects/garrafa_termica.tscn" id="10_garrafa"]
 [ext_resource type="PackedScene" path="res://scenes/objects/filtro_barro.tscn" id="11_filtro"]
+[ext_resource type="Texture2D" uid="uid://pejmn51dk5j1" path="res://assets/art/environment/props/Filtro de Barro 1.png" id="15_vwed0"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_jkq6a"]
 shader = ExtResource("2_n0q35")
@@ -40,7 +41,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_ywsyy")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 3.0
 }]
@@ -49,7 +50,7 @@ animations = [{
 
 [node name="Cenário4Cozinha" type="Sprite2D" parent="." unique_id=1711734731]
 position = Vector2(640, 360)
-texture = ExtResource("1_84w6f")
+texture = ExtResource("1_tdqr1")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1575263455]
 
@@ -71,11 +72,15 @@ grow_vertical = 2
 mouse_filter = 2
 
 [node name="Cortina" type="AnimatedSprite2D" parent="." unique_id=600916720]
-position = Vector2(438.00003, 372)
+position = Vector2(388, 365)
 scale = Vector2(0.32721096, 0.32721096)
 sprite_frames = SubResource("SpriteFrames_1ajs2")
 autoplay = "default"
 frame_progress = 0.6218115
+
+[node name="FiltroBarro" parent="." unique_id=11492349 instance=ExtResource("11_filtro")]
+z_index = 1
+position = Vector2(172, 110)
 
 [node name="Ground" parent="." unique_id=760614715 instance=ExtResource("2_d4uk0")]
 position = Vector2(1, 123)
@@ -117,8 +122,8 @@ modulate = Color(1, 1, 1, 0.9254902)
 position = Vector2(425, 18)
 
 [node name="GarrafaTermica" parent="." unique_id=1487993333 instance=ExtResource("10_garrafa")]
-position = Vector2(782, 57)
+position = Vector2(789, 127)
 
-[node name="FiltroBarro" parent="." unique_id=11492349 instance=ExtResource("11_filtro")]
-z_index = 1
-position = Vector2(115, 105)
+[node name="FiltroDeBarro1" type="Sprite2D" parent="." unique_id=1565958304]
+position = Vector2(508, 440)
+texture = ExtResource("15_vwed0")

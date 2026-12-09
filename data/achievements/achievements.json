@@ -1,0 +1,14 @@
+{
+	"achievements": {
+		"ods_06": {
+			"title": "ODS 6",
+			"title_en": "SDG 6",
+			"title_es": "ODS 6",
+			"description": "Água potável e saneamento",
+			"description_en": "Clean water and sanitation",
+			"description_es": "Agua limpia y saneamiento",
+			"accent_color": "#53BBD8",
+			"icon": "res://assets/art/ui/achievements/ods_06_agua_saneamento.png"
+		}
+	}
+}

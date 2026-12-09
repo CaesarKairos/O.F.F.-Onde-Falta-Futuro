@@ -13,6 +13,7 @@ var already_interacted = false
 # Trava opcional: se preenchida, o item só pode ser interagido quando essa
 # flag estiver setada no GameState. Vazio = comportamento original (sempre ativo).
 @export var required_flag := ""
+@export var achievement_id := ""
 
 func _ready():
 
@@ -41,6 +42,8 @@ func _process(delta):
 		if not already_interacted:
 			already_interacted = true
 			icon.visible = false
+			if achievement_id != "":
+				AchievementManager.unlock(achievement_id)
 
 		var ui = get_tree().get_first_node_in_group("message_ui")
 

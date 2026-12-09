@@ -1,6 +1,7 @@
 extends Node
 
 const SAVE_PATH := "user://save_game.json"
+const ACHIEVEMENTS_PATH := "user://achievements.json"
 
 # Saves anteriores guardavam o caminho literal da cena. Mantenha este mapa ao
 # mover cenas já publicadas para que o progresso existente continue carregando.
@@ -20,6 +21,32 @@ func _process(_delta):
 
 	if Input.is_action_just_pressed("load_game"):
 		load_game()
+
+
+func save_achievements(achievement_ids: Array[String]) -> void:
+	var file := FileAccess.open(ACHIEVEMENTS_PATH, FileAccess.WRITE)
+	if file == null:
+		push_warning("Não foi possível salvar as conquistas.")
+		return
+	file.store_string(JSON.stringify({"unlocked": achievement_ids}, "\t"))
+
+
+func load_achievements() -> Array[String]:
+	var result: Array[String] = []
+	if not FileAccess.file_exists(ACHIEVEMENTS_PATH):
+		return result
+
+	var file := FileAccess.open(ACHIEVEMENTS_PATH, FileAccess.READ)
+	if file == null:
+		return result
+
+	var parsed = JSON.parse_string(file.get_as_text())
+	if typeof(parsed) != TYPE_DICTIONARY:
+		return result
+
+	for achievement_id in parsed.get("unlocked", []):
+		result.append(str(achievement_id))
+	return result
 
 
 func save_game() -> void:

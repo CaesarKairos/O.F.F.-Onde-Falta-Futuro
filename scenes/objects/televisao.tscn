@@ -6,6 +6,7 @@
 size = Vector2(210, 125.125)
 
 [node name="Televisao" unique_id=15208082 instance=ExtResource("1_5bekt")]
+achievement_id = "ods_06"
 message = "[slow]Está ligado no jornal...[/slow] A barra diz: '*Chuva atípica* castiga a cidade e bueiros não dão conta'.[pause=350] Todo ano é a mesma história. [fast]O bueiro tá entupido de lixo e falta de estrutura, mas é mais fácil culpar os céus do que admitir o *descaso*.[/fast]"
 message_en = "[slow]It's on the news...[/slow] The ticker says: '*Unusual rain* hits the city and drains can't keep up'.[pause=350] Every year it's the same story. [fast]The drain is clogged with trash and lack of infrastructure, but it's easier to blame the skies than admit the *neglect*.[/fast]"
 message_es = "[slow]Está en las noticias...[/slow] El letrero dice: '*Lluvia atípica* azota la ciudad y los desagües no dan abasto'.[pause=350] Cada año es la misma historia. [fast]El desagüe está obstruido con basura y falta de infraestructura, pero es más fácil culpar al cielo que admitir el *abandono*.[/fast]"

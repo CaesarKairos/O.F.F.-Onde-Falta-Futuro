@@ -28,6 +28,7 @@ SettingsManager="*res://scripts/managers/settings_manager.gd"
 LocalizationManager="*uid://dbbwru3jyoil0"
 TransitionManager="*res://scenes/ui/transitions/transition_manager.tscn"
 TimerManager="*res://scripts/managers/timer_manager.gd"
+AchievementManager="*res://scripts/managers/achievement_manager.gd"
 
 [display]
 
