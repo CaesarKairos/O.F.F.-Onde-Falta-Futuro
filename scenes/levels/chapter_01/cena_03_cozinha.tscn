@@ -14,6 +14,7 @@
 [ext_resource type="PackedScene" uid="uid://dwryj7m14bx1c" path="res://scenes/objects/porta_chaves.tscn" id="9_chav"]
 [ext_resource type="PackedScene" path="res://scenes/objects/garrafa_termica.tscn" id="10_garrafa"]
 [ext_resource type="PackedScene" path="res://scenes/objects/filtro_barro.tscn" id="11_filtro"]
+[ext_resource type="Texture2D" uid="uid://bwu5iepicwtlu" path="res://assets/art/environment/props/torta.png" id="15_eqdo1"]
 [ext_resource type="Texture2D" uid="uid://pejmn51dk5j1" path="res://assets/art/environment/props/Filtro de Barro 1.png" id="15_vwed0"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_jkq6a"]
@@ -44,6 +45,35 @@ animations = [{
 "loop": 1,
 "name": &"default",
 "speed": 3.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nv4y7"]
+atlas = ExtResource("15_eqdo1")
+region = Rect2(0, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r6axo"]
+atlas = ExtResource("15_eqdo1")
+region = Rect2(512, 0, 512, 512)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lgq7k"]
+atlas = ExtResource("15_eqdo1")
+region = Rect2(1024, 0, 512, 512)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_sja5g"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nv4y7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r6axo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lgq7k")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 2.0
 }]
 
 [node name="cena 03 - cozinha" type="Node2D" unique_id=816225611]
@@ -123,6 +153,13 @@ position = Vector2(461.92, 18)
 
 [node name="GarrafaTermica" parent="." unique_id=1487993333 instance=ExtResource("10_garrafa")]
 position = Vector2(789, 127)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1195063435]
+position = Vector2(1045, 471)
+scale = Vector2(0.5292969, 0.5292969)
+sprite_frames = SubResource("SpriteFrames_sja5g")
+autoplay = "default"
+frame_progress = 0.21887895
 
 [node name="FiltroDeBarro1" type="Sprite2D" parent="." unique_id=1565958304]
 position = Vector2(508, 440)
