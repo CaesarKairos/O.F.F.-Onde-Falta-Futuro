@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bghxvgdybain6"]
 
-[ext_resource type="Texture2D" uid="uid://c60uko1kyocjb" path="res://assets/art/environment/backgrounds/novo_fundo_cozinha.png" id="1_tdqr1"]
+[ext_resource type="Texture2D" uid="uid://b60a54su0v2bg" path="res://assets/art/environment/backgrounds/novo_fundo_cozinha.png" id="1_tdqr1"]
 [ext_resource type="PackedScene" uid="uid://bvipaiyrwp280" path="res://scenes/objects/environment/ground.tscn" id="2_d4uk0"]
 [ext_resource type="Shader" uid="uid://d1j3ns8mc8g66" path="res://shaders/granulacao.gdshader" id="2_n0q35"]
 [ext_resource type="Shader" uid="uid://dniwj1ur2mham" path="res://shaders/vinheta.gdshader" id="3_4qcon"]
@@ -119,7 +119,7 @@ hide_during_dialogue = false
 
 [node name="PortaChaves" parent="." unique_id=1282552993 instance=ExtResource("9_chav")]
 modulate = Color(1, 1, 1, 0.9254902)
-position = Vector2(425, 18)
+position = Vector2(461.92, 18)
 
 [node name="GarrafaTermica" parent="." unique_id=1487993333 instance=ExtResource("10_garrafa")]
 position = Vector2(789, 127)

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dw46s2b4hiqhs"
-path="res://.godot/imported/poltrona 2.png-f8c9de0204d0fc189203398ee742b7fa.ctex"
+uid="uid://bwu5iepicwtlu"
+path="res://.godot/imported/torta.png-c5557a2e0a64202efd3877906af828b2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/art/environment/backgrounds/poltrona 2.png"
-dest_files=["res://.godot/imported/poltrona 2.png-f8c9de0204d0fc189203398ee742b7fa.ctex"]
+source_file="res://assets/art/environment/props/torta.png"
+dest_files=["res://.godot/imported/torta.png-c5557a2e0a64202efd3877906af828b2.ctex"]
 
 [params]
 

@@ -83,6 +83,7 @@ position = Vector2(400, 332)
 shape = SubResource("RectangleShape2D_171rm")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1091722649]
+visible = false
 modulate = Color(1, 1, 1, 0.69803923)
 position = Vector2(401.00003, 308)
 scale = Vector2(0.225, 0.225)
